@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>密臋mv_密臋mv热门曲目_密臋mv在线欣赏</title>
+<meta name="description" content="密臋mv品牌官方站点，精选密臋mv热门曲目与原创影像，提供密臋mv在线欣赏、幕后解析、歌单推荐与粉丝互动社区，持续更新高清内容。">
+<meta name="keywords" content="密臋mv,密臋mv热门曲目,密臋mv在线欣赏,密臋mv歌单,密臋mv幕后">
+<meta name="author" content="密臋mv">
+<meta property="og:title" content="密臋mv_密臋mv热门曲目_密臋mv在线欣赏">
+<meta property="og:description" content="密臋mv品牌官方站点，精选密臋mv热门曲目与原创影像，提供密臋mv在线欣赏、幕后解析与歌单推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#12433f;
+  --brand-light:#3fa39b;
+  --accent:#e0a33c;
+  --bg:#f4f7f6;
+  --surface:#ffffff;
+  --ink:#1a2322;
+  --ink-soft:#51635f;
+  --line:#dde6e4;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,67,63,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .25vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-dark);font-weight:600;
+}
+.primary-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.primary-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{background:#eaf4f2;color:var(--brand-dark);text-decoration:none}
+.primary-nav a.is-active{background:var(--brand);color:#fff}
+
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .primary-nav{position:absolute;left:0;right:0;top:100%;background:var(--surface);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.5rem .75rem 1rem}
+  .primary-nav.open{display:block}
+  .primary-nav ul{flex-direction:column;gap:.15rem}
+  .primary-nav a{padding:.7rem .8rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#0f3f3c 0%,#1f6f6b 48%,#2f8a83 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 82% 18%,rgba(224,163,60,.28),transparent 55%),
+             radial-gradient(circle at 8% 90%,rgba(255,255,255,.14),transparent 46%);
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:rgba(255,255,255,.9);margin:0 0 1.4rem;max-width:46ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;border:2px solid transparent;
+  transition:transform .18s,background .2s,color .2s,border-color .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{background:#f0b652;transform:translateY(-2px);text-decoration:none;color:#2a1c00}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-figure{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* ---------- Section basics ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.05rem);margin:0 0 .6rem;color:var(--brand-dark);letter-spacing:.4px}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:#e6f2f0;padding:.28rem .8rem;border-radius:999px;margin-bottom:.75rem;
+}
+.section-alt{background:var(--surface)}
+
+/* ---------- Cards grid ---------- */
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.section-alt .card{background:#fbfdfd}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdad6}
+.card-thumb{position:relative;overflow:hidden;background:#e8f1ef}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,67,63,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark)}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card-meta{display:flex;gap:.7rem;font-size:.8rem;color:#7b8d89;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.chip-btn{
+  background:#eef5f4;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .78rem;font-size:.82rem;color:var(--brand-dark);font-weight:600;
+  display:inline-flex;align-items:center;gap:.35rem;transition:background .2s,border-color .2s,color .2s;
+}
+.chip-btn:hover{background:#dcece9;border-color:#a9cdc8}
+.chip-btn.liked{background:#fdeee6;border-color:#f0b99e;color:#b5542a}
+.chip-btn.faved{background:#fdf3dd;border-color:#e7c67f;color:#8a6100}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.16)}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-soft);transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+.no-result{padding:2rem 1rem;text-align:center;color:var(--ink-soft);background:#fbfdfd;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+.no-result.show{display:block}
+
+/* ---------- Feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:5/4;object-fit:cover}
+.split h3{font-size:1.25rem;margin:.9rem 0 .5rem;color:var(--brand-dark)}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.feature-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft)}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.65rem;height:.65rem;border-radius:50%;
+  background:var(--accent);
+}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+
+/* ---------- Stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:linear-gradient(160deg,#12433f,#1f6f6b);color:#fff;border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat strong{display:block;font-size:1.7rem;line-height:1.2;color:#ffd894}
+.stat span{font-size:.86rem;color:rgba(255,255,255,.85)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-weight:700;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .ico{transition:transform .25s;color:var(--brand-light);font-size:1.15rem;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 0;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{max-height:480px;padding:0 1.1rem 1.05rem}
+
+/* ---------- Community / comments ---------- */
+.comment-list{display:grid;gap:.9rem;margin-top:1.2rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{width:2.1rem;height:2.1rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--brand));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto}
+.comment-head b{font-size:.95rem;color:var(--brand-dark)}
+.comment-head time{font-size:.78rem;color:#869894}
+.comment p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.reply-toggle{margin-top:.5rem;background:none;border:0;color:var(--brand);font-weight:600;font-size:.86rem;padding:0}
+.reply-toggle:hover{text-decoration:underline}
+.reply-box{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft)}
+.comment.open .reply-box{display:block}
+
+/* ---------- Newsletter / CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#12433f,#2b7d76);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.88)}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 170px;padding:.7rem .9rem;border-radius:10px;border:0;background:rgba(255,255,255,.95);color:var(--ink);
+}
+.subscribe button{
+  background:var(--accent);border:0;border-radius:10px;padding:.7rem 1.3rem;font-weight:700;color:#2a1c00;
+  transition:background .2s,transform .18s;
+}
+.subscribe button:hover{background:#f0b652;transform:translateY(-2px)}
+.sub-msg{font-size:.85rem;margin-top:.5rem;color:#ffe0a8;min-height:1.2em}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0e2f2c;color:#c8dad7;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#c8dad7;font-size:.9rem}
+.site-footer a:hover{color:#ffd894}
+.site-footer p{font-size:.9rem;color:#a9c2be;margin:.4rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8faeaa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- Toast & Back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0e2f2c;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="密臋mv 首页">
+      <span class="logo-mark" aria-hidden="true">密</span>密臋mv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      ☰ 菜单
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#library">曲目库</a></li>
+        <li><a href="#behind">幕后解析</a></li>
+        <li><a href="#curation">歌单企划</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">粉丝社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">原创影像 · 音乐现场</span>
+        <h1 id="hero-title">密臋mv：把每一帧节奏，做成可收藏的<em>视觉现场</em></h1>
+        <p>密臋mv 是一个专注原创音乐影像的作品站。我们把声音的呼吸、光影的起伏与舞蹈的线条编织成可反复观看的短篇，收录热门曲目、幕后花絮与主题歌单，让每一次播放都像亲临现场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览密臋mv曲目</a>
+          <a class="btn btn-ghost" href="#behind">看幕后故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=70"
+             alt="密臋mv录制现场：暖色灯光下的舞台与乐队演奏瞬间" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section-alt" id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌定位</span>
+        <h2 id="intro-title">密臋mv 在做什么</h2>
+        <p>我们相信影像不是音乐的附属品，而是让旋律得以被“看见”的第二层结构。密臋mv 从企划、拍摄到后期调色坚持小团队、长周期的制作方式，为每一个合作曲目建立独立的视觉语言。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>原创企划先行</h3>
+            <p>每个密臋mv项目都从一张情绪板和一段旋律草图开始，先确定叙事节奏，再决定镜头语言。我们避免模板化的剪辑套路，让画面跟着音乐走，而不是反过来。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>现场感优先</h3>
+            <p>密臋mv 偏爱实景与一次成型的长镜头。无论是旧仓库、天台还是深夜街角，真实的空气感、颗粒感和环境声都被保留在最终成片之中。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>可持续的更新节奏</h3>
+            <p>密臋mv 每月固定更新两到三支完整作品与若干幕后短片，同时维护歌单与曲目档案，让观众可以在一个稳定的节奏里持续发现新鲜的视听内容。</p>
+          </div>
+        </article>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><strong>186</strong><span>已发布密臋mv作品</span></div>
+        <div class="stat" role="listitem"><strong>42</strong><span>合作音乐人</span></div>
+        <div class="stat" role="listitem"><strong>3.6亿</strong><span>累计播放量</span></div>
+        <div class="stat" role="listitem"><strong>9.4</strong><span>观众平均评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filtering -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">曲目库</span>
+        <h2 id="library-title">密臋mv 热门曲目与在线欣赏</h2>
+        <p>以下为密臋mv本季度的重点入库作品。可用关键词搜索或按风格标签筛选，点击卡片中的按钮可为本曲目点赞或收藏，状态会在当前页面即时保留。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索曲名、音乐人或风格，例如：夜行、合成器" aria-label="搜索密臋mv曲目">
+        <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+        <button class="tag-btn" data-tag="合成器" type="button">合成器</button>
+        <button class="tag-btn" data-tag="民谣" type="button">民谣</button>
+        <button class="tag-btn" data-tag="电子" type="button">电子</button>
+        <button class="tag-btn" data-tag="说唱" type="button">说唱</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前显示 6 支密臋mv作品</p>
+
+      <div class="card-grid" id="trackGrid">
+        <article class="card" data-tag="合成器" data-key="夜行列车 陆衍 合成器 城市">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70"
+                 alt="密臋mv《夜行列车》画面：隧道灯光掠过的城市轨道" width="800" height="500" loading="lazy">
+            <span class="badge">本季主推</span>
+          </div>
+          <div class="card-body">
+            <h3>夜行列车</h3>
+            <p>陆衍以城市夜景为底，把合成器的低频铺陈与列车运行声叠合，密臋mv用一镜到底的长镜头记录从站台到天台的迁徙。</p>
+            <div class="card-meta"><span>合成器</span><span>04:12</span><span>观众评分 9.6</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="1284">♡ 点赞 <span class="n">1284</span></button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="民谣" data-key="麦浪与来信 苏叙 民谣 田野">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                 alt="密臋mv《麦浪与来信》画面：傍晚金色田野与远处山脊" width="800" height="500" loading="lazy">
+            <span class="badge">口碑作品</span>
+          </div>
+          <div class="card-body">
+            <h3>麦浪与来信</h3>
+            <p>民谣唱作人苏叙在秋收时节完成拍摄，密臋mv保留了大量自然光与风声，木吉他的颗粒质感与田野的连贯空镜相得益彰。</p>
+            <div class="card-meta"><span>民谣</span><span>03:48</span><span>观众评分 9.3</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="968">♡ 点赞 <span class="n">968</span></button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电子" data-key="潮汐频率 白璃 电子 海面">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70"
+                 alt="密臋mv《潮汐频率》画面：蓝调光线下的舞者剪影" width="800" height="500" loading="lazy">
+            <span class="badge">现场摄制</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐频率</h3>
+            <p>电子音乐人白璃把采样取自港口夜潮，密臋mv以冷暖交错的灯光和群舞编排，呈现潮水涨落般的身体层次。</p>
+            <div class="card-meta"><span>电子</span><span>05:02</span><span>观众评分 9.5</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="1520">♡ 点赞 <span class="n">1520</span></button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="说唱" data-key="街角回声 岑野 说唱 街区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70"
+                 alt="密臋mv《街角回声》画面：老城区墙面与街头涂鸦" width="800" height="500" loading="lazy">
+            <span class="badge">新作上线</span>
+          </div>
+          <div class="card-body">
+            <h3>街角回声</h3>
+            <p>说唱新人岑野把成长记忆写进歌词，密臋mv穿梭于三条真实街区，用固定机位与手持拍摄交替，保留街声的粗粝与真实。</p>
+            <div class="card-meta"><span>说唱</span><span>03:21</span><span>观众评分 9.1</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="742">♡ 点赞 <span class="n">742</span></button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="合成器" data-key="玻璃温室 沐青 合成器 植物">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70"
+                 alt="密臋mv《玻璃温室》画面：晨雾中的温室玻璃与植物叶片" width="800" height="500" loading="lazy">
+            <span class="badge">实验影像</span>
+          </div>
+          <div class="card-body">
+            <h3>玻璃温室</h3>
+            <p>沐青用缓慢的合成器音色与呼吸节拍，密臋mv在温室内完成一次关于生长与停滞的影像试验，画面以微距与远景对切。</p>
+            <div class="card-meta"><span>合成器</span><span>04:44</span><span>观众评分 9.2</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="613">♡ 点赞 <span class="n">613</span></button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电子" data-key="零点霓虹 时砾 电子 夜晚">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70"
+                 alt="密臋mv《零点霓虹》画面：夜间霓虹灯下的舞动人群" width="800" height="500" loading="lazy">
+            <span class="badge">特辑收录</span>
+          </div>
+          <div class="card-body">
+            <h3>零点霓虹</h3>
+            <p>时砾的午夜电子组曲，密臋mv以高饱和霓虹色彩与快速切换剪辑，记录城市零点的街头人群与流动灯火。</p>
+            <div class="card-meta"><span>电子</span><span>04:05</span><span>观众评分 9.0</span></div>
+            <div class="card-actions">
+              <button class="chip-btn like-btn" type="button" data-count="889">♡ 点赞 <span class="n">889</span></button>
+              <button class="chip-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的密臋mv作品，试试更短的关键词，例如“夜”“合成器”或“民谣”。</div>
+    </div>
+  </section>
+
+  <!-- Behind the scenes -->
+  <section class="section-alt" id="behind" aria-labelledby="behind-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">幕后解析</span>
+        <h2 id="behind-title">一支密臋mv如何被拍出来</h2>
+        <p>从第一次听到小样，到最终成片上传，密臋mv团队通常要走过六个阶段。我们尽量把流程做得透明，也希望观众在看到画面时，能感受到制作过程里的诚意。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.2rem">
+        <div>
+          <h3>阶段一：把小样听成画面</h3>
+          <p>密臋mv的前期会议不加讨论预算，只谈感受。制作人会反复播放小样，记录下联想到的色彩、天气、空间和人物关系，最终收敛到一句话的核心概念。这句话将成为之后所有分镜、场地和造型选择的判断标准。</p>
+          <ul class="feature-list">
+            <li>记录听觉直觉关键词，避免先入为主的视觉参考</li>
+            <li>识别歌曲的情绪峰值，确定镜头密度变化的位置</li>
+            <li>为每一首作品建立独立的视觉色调与质感方案</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+               alt="密臋mv前期筹备：桌面上摊开的情绪板与分镜草图" width="900" height="720" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=70"
+               alt="密臋mv拍摄现场：摄影师在昏暗片场调整灯具与轨道" width="900" height="720" loading="lazy">
+        </figure>
+        <div>
+          <h3>阶段二：在有限条件下做出质感</h3>
+          <p>密臋mv 的拍摄往往只有一到两天的实景窗口，所以照明与调度必须提前排练。我们更愿意把资源放在真实场地、自然光和表演者状态上，而不是堆砌复杂设备。后期调色则以统一的胶片曲线收束，保证每一支密臋mv都有辨识度。</p>
+          <ul class="feature-list">
+            <li>优先选择有自然光源与生活痕迹的实景空间</li>
+            <li>关键段落采用双机位同步，保留表演的真实反应</li>
+            <li>声音后期与画面同步精剪，避免节奏脱节</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curation -->
+  <section id="curation" aria-labelledby="curation-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">歌单企划</span>
+        <h2 id="curation-title">按场景收藏你的密臋mv歌单</h2>
+        <p>密臋mv 的曲目并不只用于聆听，也适合与具体场景绑定。以下四条主题歌单由编辑团队长期维护，每条都标明适合的时段与心境，方便你在不同状态下快速进入同样的频率。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>通勤与夜间步行</h3>
+            <p>收录《夜行列车》《零点霓虹》等作品，节拍稳定、画面流动性强，适合佩戴耳机在地铁与街道之间穿行。密臋mv建议用完整段落顺序播放，会发现情绪是连续推进的。</p>
+            <div class="card-meta"><span>推荐时段：18:00–23:00</span></div>
+            <div class="card-actions">
+              <button class="chip-btn fav-btn" type="button">☆ 收藏歌单</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>周末缓慢清晨</h3>
+            <p>以《麦浪与来信》《玻璃温室》为主轴，画面偏暖、节奏舒缓。密臋mv在这条歌单里保留了较长的空镜，适合配合一杯热饮、一本薄书，把时间慢慢拉长。</p>
+            <div class="card-meta"><span>推荐时段：07:00–10:00</span></div>
+            <div class="card-actions">
+              <button class="chip-btn fav-btn" type="button">☆ 收藏歌单</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>居家运动与节奏驱动</h3>
+            <p>《潮汐频率》与《街角回声》构成高能量段落，剪辑节奏明快、鼓点清晰。密臋mv建议以循环方式播放，用较少的切换成本维持运动中的专注状态。</p>
+            <div class="card-meta"><span>推荐时段：任意运动时段</span></div>
+            <div class="card-actions">
+              <button class="chip-btn fav-btn" type="button">☆ 收藏歌单</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>深夜独处与思考</h3>
+            <p>收录偏暗色调与低饱和画面的密臋mv作品，整体音量动态被压缩到更平缓的范围，适合在关灯之后把屏幕亮度调低，安静地看完一支完整影像。</p>
+            <div class="card-meta"><span>推荐时段：23:00–01:00</span></div>
+            <div class="card-actions">
+              <button class="chip-btn fav-btn" type="button">☆ 收藏歌单</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于密臋mv 的观看与投稿</h2>
+        <p>这里整理了观众与创作者最常提出的问题。点击问题即可展开答案，内容会随密臋mv的更新节奏持续补充。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">密臋mv的作品多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">密臋mv保持每月两到三支完整作品的更新节奏，幕后解析短片通常在正片发布后一周内上线。遇到主题企划季，更新频率会相应提高，具体排期会提前在社区公告中说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看密臋mv需要注册账号吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">无需注册即可浏览曲目库、查看幕后解析与歌单内容。点赞、收藏与社区评论等互动功能需要在浏览器端保持页面会话状态，以便记录你在当前页面的操作结果。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">音乐人可以如何参与密臋mv企划？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们欢迎拥有完整小样的原创音乐人通过社区入口提交合作意向。团队会在收到资料后的十个工作日内给出初步反馈，符合条件的项目将进入密臋mv的企划排期，并共同确定视觉方向与拍摄窗口。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">密臋mv的画质与播放体验如何保证？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">所有作品均以高标准母版制作，页面端采用按需加载与自适应分辨率策略，保证在移动网络下也能较快起播。密臋mv建议在无线网络环境或稳定连接下观看，以获得完整的色彩与细节表现。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在商业场合使用密臋mv曲目吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">密臋mv内容版权归制作团队及合作音乐人共同所有，个人非商业观看不受限制。商业放映、二次剪辑或公开场合使用需通过页面底部的联系方式与我们取得授权，我们会根据使用场景提供相应方案。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">粉丝社区</span>
+        <h2 id="community-title">听众正在讨论密臋mv</h2>
+        <p>每支密臋mv上线后，社区里都会留下许多细致到镜头与音色的讨论。以下是本周精选评论，点击“展开回复”可查看编辑团队的补充说明。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <b>林间慢拍</b><time datetime="2026-12-02">2026-12-02</time>
+          </div>
+          <p>《夜行列车》里那一段从站台到天台的转场太顺了，看完回头再听一遍，才发现合成器的进入点和画面切换完全咬合。</p>
+          <button class="reply-toggle" type="button">展开回复</button>
+          <div class="reply-box">密臋mv编辑：这段确实是靠音乐结构倒推分镜的，剪辑时保留了列车进站的原始音效，让转场有一个自然的“呼吸口”。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <b>周末慢生活</b><time datetime="2026-12-01">2026-12-01</time>
+          </div>
+          <p>把《麦浪与来信》放进清晨歌单之后，整个周末的节奏都慢下来了。密臋mv对这种自然光的处理很少见，没有过度修饰。</p>
+          <button class="reply-toggle" type="button">展开回复</button>
+          <div class="reply-box">密臋mv编辑：那几天恰好是阴转晴，我们放弃了补光方案，直接等到云层散开才开机，成片保留了大部分天然反差。</div>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <b>陈默听歌</b><time datetime="2026-11-30">2026-11-30</time>
+          </div>
+          <p>《潮汐频率》的群舞段落在手机上也很清楚，动作层次没有被压缩掉，密臋mv在剪辑节奏上做了不少取舍。</p>
+          <button class="reply-toggle" type="button">展开回复</button>
+          <div class="reply-box">密臋mv编辑：竖屏适配是在初剪阶段就考虑的问题，我们为关键动作预留了中心安全区，避免在移动端裁切时损失信息。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅密臋mv 更新提醒</h2>
+          <p>留下邮箱，新作品上线、歌单上新与幕后解析发布时，我们会第一时间通知你。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="your@email.com" aria-label="订阅邮箱" required>
+            <button type="submit">订阅</button>
+          </form>
+          <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于密臋mv</h4>
+        <p>密臋mv 是一个专注原创音乐影像的内容品牌，以真实的现场感与稳定的更新节奏，为听众提供可反复观看的视觉作品。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#library">密臋mv曲目库</a></li>
+          <li><a href="#behind">幕后解析</a></li>
+          <li><a href="#curation">歌单企划</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#library">密臋mv热门曲目</a></li>
+          <li><a href="#library">密臋mv在线欣赏</a></li>
+          <li><a href="#curation">密臋mv歌单推荐</a></li>
+          <li><a href="#community">密臋mv粉丝社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="#community">音乐人合作</a></li>
+          <li><a href="#faq">版权与授权</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 密臋mv 原创音乐影像品牌 · 内容仅供观看与交流</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "密臋mv",
+  "description": "密臋mv是一个专注原创音乐影像的作品品牌，提供密臋mv热门曲目、在线欣赏、幕后解析与主题歌单。",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "sameAs": ["https://example.com/community"],
+  "foundingDate": "2021-06-01",
+  "slogan": "把每一帧节奏，做成可收藏的视觉现场"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "密臋mv",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/#library?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "密臋mv的作品多久更新一次？", "acceptedAnswer": {"@type": "Answer", "text": "密臋mv保持每月两到三支完整作品的更新节奏，幕后解析短片通常在正片发布后一周内上线。"}},
+    {"@type": "Question", "name": "观看密臋mv需要注册账号吗？", "acceptedAnswer": {"@type": "Answer", "text": "无需注册即可浏览曲目库、查看幕后解析与歌单内容，互动功能在浏览器端即时生效。"}},
+    {"@type": "Question", "name": "音乐人可以如何参与密臋mv企划？", "acceptedAnswer": {"@type": "Answer", "text": "可通过社区入口提交合作意向，团队会在十个工作日内给出初步反馈。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && primaryNav.classList.contains('open')){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.primary-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Filtering ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#trackGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var noResult = document.getElementById('noResult');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || card.getAttribute('data-tag') === activeTag;
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '当前显示 ' + visible + ' 支密臋mv作品' + (activeTag !== '全部' ? '（标签：' + activeTag + '）' : '');
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Like / Favorite ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      var cur = parseInt(btn.getAttribute('data-count'), 10);
+      if(liked){
+        cur += 1;
+        btn.setAttribute('data-count', cur);
+        n.textContent = cur;
+        btn.innerHTML = '♥ 已赞 <span class="n">' + cur + '</span>';
+        showToast('已为这支密臋mv点赞');
+      } else {
+        cur -= 1;
+        btn.setAttribute('data-count', cur);
+        btn.innerHTML = '♡ 点赞 <span class="n">' + cur + '</span>';
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      if(btn.classList.contains('fav-btn') && btn.textContent.indexOf('歌单') > -1){
+        btn.textContent = faved ? '★ 已收藏歌单' : '☆ 收藏歌单';
+        showToast(faved ? '歌单已加入收藏' : '已移出收藏');
+      } else {
+        btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+        showToast(faved ? '已收藏这支密臋mv' : '已取消收藏');
+      }
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Comment reply ---------- */
+  document.querySelectorAll('#commentList .reply-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.comment');
+      var open = item.classList.toggle('open');
+      btn.textContent = open ? '收起回复' : '展开回复';
+    });
+  });
+
+  /* ---------- Subscribe ---------- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var subMsg = document.getElementById('subMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，密臋mv的新作品上线时会第一时间通知你。';
+    showToast('订阅成功，感谢关注密臋mv');
+    form.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
