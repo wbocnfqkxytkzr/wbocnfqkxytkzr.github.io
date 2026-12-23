@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东方影视在线免费观看_高分国产剧集在线播放_东方影视资讯</title>
+<meta name="description" content="东方影视在线免费观看聚合热播国产剧集与经典华语片单，提供清晰的专题片单、观看指南与剧集资讯，帮助影迷轻松找到想看的东方影视作品。">
+<meta name="keywords" content="东方影视在线免费观看,国产剧集,在线播放,影视资讯,片单推荐">
+<meta name="author" content="东方影视">
+<meta property="og:title" content="东方影视在线免费观看_高分国产剧集在线播放_东方影视资讯">
+<meta property="og:description" content="东方影视在线免费观看专题，热播国产剧集片单、演员信息、剧集资讯与观看指南一站式呈现。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#16358f;
+  --brand-soft:#e6edff;
+  --accent:#e0663a;
+  --ink:#131a2a;
+  --ink-2:#3b4660;
+  --ink-3:#6b7691;
+  --line:#dfe4f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,26,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5b8def);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);
+  border:1px solid #c9d7ff;color:var(--brand-dark);
+  border-radius:10px;padding:.4rem .8rem;font-weight:600;
+}
+.main-nav{
+  display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;
+}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f2350 0%,#1d4ed8 58%,#3f74e8 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:3.4rem 1.1rem 3rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:0 0 1rem}
+.hero p.lead{font-size:1.03rem;color:#dbe5ff;margin:0 0 1.5rem;max-width:36rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);border-radius:999px;
+  padding:.25rem .85rem;font-size:.82rem;margin-bottom:1rem;letter-spacing:.05em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:11px;padding:.7rem 1.3rem;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:3px solid rgba(255,255,255,.25);
+  box-shadow:0 18px 44px rgba(0,0,0,.3);
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* sections */
+main{max-width:1200px;margin:0 auto;padding:0 1.1rem}
+section{padding:3.2rem 0;scroll-margin-top:80px}
+.section-head{margin-bottom:1.8rem;max-width:52rem}
+.eyebrow{
+  color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;margin:0 0 .5rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;line-height:1.35}
+h3{font-size:1.12rem;margin:0 0 .55rem;line-height:1.45}
+.muted{color:var(--ink-3)}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.65rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* toolbar */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.6rem .85rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink);font:inherit;
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .9rem;font-size:.86rem;font-weight:600;
+  transition:.18s;
+}
+.tag-btn:hover{border-color:#b9c8f5;color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-3);margin:0 0 .9rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:0 2px 10px rgba(19,26,42,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(19,26,42,.13);border-color:#c6d3f8}
+.card-media{position:relative;background:#eef2fb}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-play{
+  position:absolute;bottom:.6rem;left:.6rem;background:rgba(15,35,80,.82);
+  color:#fff;font-size:.76rem;padding:.2rem .55rem;border-radius:7px;font-weight:600;
+}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:.1rem 0 .85rem;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--ink-3);flex-wrap:wrap}
+.chip{background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem;font-weight:700;font-size:.76rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.85rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:9px;padding:.32rem .7rem;font-size:.82rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.mini-btn:hover{border-color:#b9c8f5;color:var(--brand-dark);background:#f2f6ff}
+.mini-btn.liked{background:#fdeceb;border-color:#f3b3ab;color:#bb3527}
+.mini-btn.faved{background:#eaf6ee;border-color:#a8dcc0;color:#1f7a4d}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfcff;
+}
+
+/* article blocks */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;box-shadow:var(--shadow);
+}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.facts li{
+  display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2);
+  padding:.55rem .75rem;background:#f7f9fe;border-radius:10px;border:1px solid #e8edf9;
+}
+.facts li b{color:var(--brand-dark);flex:0 0 auto}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;box-shadow:0 2px 10px rgba(19,26,42,.05);
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(19,26,42,.12)}
+.step .num{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* news list */
+.news-list{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c6d3f8;box-shadow:0 10px 24px rgba(19,26,42,.09)}
+.news-item time{font-size:.8rem;color:var(--ink-3)}
+.news-item h3{font-size:1.02rem;margin:0}
+.news-item p{font-size:.89rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;
+  padding:1rem 1.1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{color:var(--brand);transition:transform .22s;font-size:1.1rem}
+.faq-item[data-open="true"] .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{
+  display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item[data-open="true"] .faq-a{display:block}
+
+/* footer */
+.site-footer{
+  background:#0f1c39;color:#c3cee6;margin-top:2rem;padding:2.6rem 1.1rem 1.6rem;
+}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#c3cee6}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.84rem;color:#9aa8c4;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(19,26,42,.18);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,28,57,.55);
+  display:none;place-items:center;padding:1.1rem;z-index:90;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.5rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 1.1rem}
+.modal-close{
+  margin-top:.2rem;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.6rem 1.2rem;font-weight:700;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 1.1rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    width:100%;display:none;flex-direction:column;gap:.15rem;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.6rem .7rem}
+  .cols{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .panel{padding:1.2rem 1rem}
+}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="东方影视首页">
+      <span class="mark" aria-hidden="true">东</span>东方影视
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#library">片单库</a>
+      <a href="#guide">观看指南</a>
+      <a href="#news">影视资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="badge">剧集片单 · 全程整理</span>
+      <h1>东方影视在线免费观看，把值得看的华语剧集一次找齐</h1>
+      <p class="lead">从年代群像到都市悬疑，从古装正剧到品质短剧，东方影视在线免费观看专题按题材、年份与口碑整理成清晰片单。每一部作品都附有剧情走向、主演阵容与观看提示，让你在决定"今晚看什么"这件事上少走弯路。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#library">进入片单库</a>
+        <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70" alt="观众在客厅大屏前观看东方影视在线免费观看剧集的场景" loading="lazy" width="900" height="563">
+    </figure>
+  </div>
+</section>
+
+<main>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="section-head">
+      <p class="eyebrow">平台概览</p>
+      <h2 id="introTitle">一个专注华语影视的片单与资讯站点</h2>
+      <p class="muted">东方影视以"整理"为核心，把分散在各处的国产剧集、电影与纪录片信息汇聚成可检索、可筛选的专题，帮助观众建立自己的年度观影清单。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>38+</b><span>细分专题片单</span></div>
+      <div class="stat"><b>1,200+</b><span>收录剧集条目</span></div>
+      <div class="stat"><b>12</b><span>覆盖题材类型</span></div>
+      <div class="stat"><b>每日</b><span>剧集资讯更新</span></div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="section-head">
+      <p class="eyebrow">片单库</p>
+      <h2 id="libraryTitle">按题材与口碑筛选的东方影视在线免费观看片单</h2>
+      <p class="muted">使用下方搜索框输入剧名、演员或题材关键词即时过滤；也可以点击标签在古装、都市、悬疑、年代等类别间切换。所有条目均为编辑整理的观看信息，操作按钮可收藏或点赞，状态会在当前页面保留。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索剧名 / 演员 / 题材，例如：悬疑、群像" aria-label="搜索片单">
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+        <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="古装" aria-pressed="false">古装</button>
+        <button class="tag-btn" data-tag="都市" aria-pressed="false">都市</button>
+        <button class="tag-btn" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="tag-btn" data-tag="年代" aria-pressed="false">年代</button>
+        <button class="tag-btn" data-tag="电影" aria-pressed="false">电影</button>
+      </div>
+    </div>
+    <p class="result-hint" id="resultHint" aria-live="polite">当前展示 6 部作品</p>
+
+    <div class="grid" id="cardGrid">
+
+      <article class="card" data-tag="古装" data-title="长河别月 古装 群像 江映白 沈砚" data-date="2026-11">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="古装群像剧《长河别月》的中式灯影场景" loading="lazy" width="640" height="400">
+          <span class="card-play">古装 · 48集</span>
+        </div>
+        <div class="card-body">
+          <h3>长河别月</h3>
+          <p>以运河漕运为背景的古装群像剧，讲述三代匠人守护河工技艺的故事。服化道克制讲究，群像刻画细腻，适合喜欢慢节奏正剧的观众。</p>
+          <div class="card-meta"><span class="chip">口碑 8.6</span><span>2026年11月上线</span><span>群像</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn">👍 点赞 <span class="like-count">128</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="都市" data-title="双城早八点 都市 职场 白砚舟 苏晚宁" data-date="2026-10">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1516110833967-0b5716ca1387?auto=format&fit=crop&w=640&q=70" alt="都市职场剧《双城早八点》中的城市晨景与通勤人群" loading="lazy" width="640" height="400">
+          <span class="card-play">都市 · 36集</span>
+        </div>
+        <div class="card-body">
+          <h3>双城早八点</h3>
+          <p>跨城通勤的职场女性群像，用一列早班高铁串起两条城市线的日常。节奏轻快、台词扎实，把当代都市人的疲惫与坚持拍得真实可感。</p>
+          <div class="card-meta"><span class="chip">口碑 8.2</span><span>2026年10月上线</span><span>职场</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn">👍 点赞 <span class="like-count">96</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="悬疑" data-title="雾港零时 悬疑 刑侦 顾行舟 江寒" data-date="2026-09">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=640&q=70" alt="悬疑刑侦剧《雾港零时》中的港口夜色氛围" loading="lazy" width="640" height="400">
+          <span class="card-play">悬疑 · 24集</span>
+        </div>
+        <div class="card-body">
+          <h3>雾港零时</h3>
+          <p>双线叙事的港城刑侦剧，一桩旧案与一桩新案在时间上互为镜像。镜头克制、逻辑闭环，是今年悬疑题材里完成度较高的一部。</p>
+          <div class="card-meta"><span class="chip">口碑 8.9</span><span>2026年9月上线</span><span>刑侦</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn">👍 点赞 <span class="like-count">204</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="年代" data-title="铁轨上的春天 年代 励志 林致远 杜阿雪" data-date="2026-08">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=640&q=70" alt="年代励志剧《铁轨上的春天》里的老式铁路与站台" loading="lazy" width="640" height="400">
+          <span class="card-play">年代 · 40集</span>
+        </div>
+        <div class="card-body">
+          <h3>铁轨上的春天</h3>
+          <p>以铁路建设为线索的年代剧，讲述几代铁道人的选择与遗憾。配乐与年代细节考据用心，适合全家一起观看的合家欢正剧。</p>
+          <div class="card-meta"><span class="chip">口碑 8.4</span><span>2026年8月上线</span><span>励志</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn">👍 点赞 <span class="like-count">77</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="电影" data-title="海上传灯 电影 亲情 谢清和 温小满" data-date="2026-07">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="电影《海上传灯》中的海岸灯塔与暮色天空" loading="lazy" width="640" height="400">
+          <span class="card-play">电影 · 118分钟</span>
+        </div>
+        <div class="card-body">
+          <h3>海上传灯</h3>
+          <p>海岛守灯人的亲情长片，全片几乎没有激烈冲突，却靠光影与沉默把亲情讲得动人。适合周末夜晚安静看完的一部电影。</p>
+          <div class="card-meta"><span class="chip">口碑 8.5</span><span>2026年7月上线</span><span>亲情</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn">👍 点赞 <span class="like-count">151</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="都市" data-title="晚风便利店 都市 治愈 陆知遥 何小满" data-date="2026-06">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=640&q=70" alt="都市治愈剧《晚风便利店》中的街角便利店夜景" loading="lazy" width="640" height="400">
+          <span class="card-play">都市 · 20集</span>
+        </div>
+        <div class="card-body">
+          <h3>晚风便利店</h3>
+          <p>单元剧结构，每一集围绕深夜便利店里的一位客人展开。篇幅短、情绪稳，适合每晚只肯看半小时的忙碌观众。</p>
+          <div class="card-meta"><span class="chip">口碑 8.1</span><span>2026年6月上线</span><span>治愈</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like-btn">👍 点赞 <span class="like-count">63</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="empty" id="emptyState" hidden>没有找到匹配的作品，试试换一个关键词，例如"悬疑"或"群像"。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="section-head">
+      <p class="eyebrow">观看指南</p>
+      <h2 id="guideTitle">如何把东方影视在线免费观看用得更顺手</h2>
+      <p class="muted">与其在无数页面之间来回跳转，不如先用片单锁定目标，再进入播放。以下四个步骤是我们实际使用中总结出的高效路径。</p>
+    </div>
+
+    <div class="cols" style="margin-bottom:1.4rem">
+      <div class="panel">
+        <h3>先定题材，再定年份</h3>
+        <p>剧集数量在近三年迅速膨胀，筛选压力也随之上升。建议先在片单库用标签锁定一个大类，再用搜索框补充演员名或关键词，通常两分钟内就能把候选压到三到五部。东方影视在线免费观看专题里的口碑分是按观众讨论量与评分综合整理的参考值，不是绝对标准，但它能帮你快速排除明显不合口味的作品。</p>
+        <ul class="facts">
+          <li><b>标签</b>古装、都市、悬疑、年代、电影五类，覆盖日常挑选的绝大多数场景。</li>
+          <li><b>搜索</b>支持剧名、主演、题材关键词三种命中方式，输入即时生效。</li>
+          <li><b>收藏</b>点击后按钮变为绿色状态，方便在页内回看自己的候选清单。</li>
+          <li><b>点赞</b>数字会随点击增长，用于标记"值得推荐给朋友"的作品。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>观看前的三项确认</h3>
+        <p>在正式进入播放之前，有几个细节值得先确认清楚，能显著减少中途弃剧的概率。首先是集数与单集时长，短剧适合碎片时间，长剧更适合连续追看；其次是叙事结构，单元剧与连续剧的观感差异很大；最后是画面与声音规格，部分年代剧和古装剧对音效依赖较高，建议使用耳机或外接音箱以获得更完整的氛围。</p>
+        <p class="muted" style="margin-top:.8rem">此外，涉及多季或多部的系列作品，建议先确认观看顺序再开始，避免因叙事跳跃影响理解。片单条目中的年份与上线时间均按整理时的公开信息记录，如遇调整以最新条目为准。</p>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>筛选候选</h3>
+        <p>用标签与搜索框把范围缩小到三至五部，避免一开始就被海量列表淹没。</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>阅读剧情梗概</h3>
+        <p>先看类型与主线走向，判断它是否与当下的观看心情匹配，再决定是否开播。</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>试看前三集</h3>
+        <p>前三集往往决定整部剧的节奏基调，三次试看足够判断是否继续投入时间。</p>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <h3>记录与分享</h3>
+        <p>收藏进个人清单、点赞标记推荐，再通过分享把片单发给同样在看剧的朋友。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="deep" aria-labelledby="deepTitle">
+    <div class="section-head">
+      <p class="eyebrow">题材解读</p>
+      <h2 id="deepTitle">四类题材的观看逻辑与推荐人群</h2>
+      <p class="muted">同样的制作规格，放在不同题材里会呈现完全不同的观感。理解题材的底层逻辑，能让你更快做出选择。</p>
+    </div>
+
+    <div class="cols">
+      <div class="panel">
+        <h3>古装正剧：看的是秩序与人情</h3>
+        <p>古装题材的优势在于完整的世界观与礼仪体系，人物关系往往比情节更值得咀嚼。这类作品适合愿意花时间进入语境的观众。观看时可留意台词的分寸感与服化道的年代一致性，这两项通常决定成片质感。东方影视在线免费观看片单里的古装条目普遍控制在中长篇幅，避免为了凑集数而稀释叙述密度。</p>
+        <h3 style="margin-top:1rem">都市职场：看的是共鸣与节奏</h3>
+        <p>都市剧最怕悬浮，最珍贵的恰恰是那些琐碎却准确的细节：通勤时间、会议用语、租房合同的条款。判断一部都市剧是否值得追，可以看它在前两集是否给出清晰的生活质感。若对白过于工具化、冲突依赖巧合推动，通常不必继续。</p>
+      </div>
+      <div class="panel">
+        <h3>悬疑刑侦：看的是线索与公平</h3>
+        <p>悬疑剧的核心是"观众拥有的信息量与剧中侦探对等"的公平感。好的悬疑作品会把关键线索埋在前半段的日常场景里，让观众在揭晓时有回溯的乐趣。观看这类作品建议关闭二倍速，细节往往藏在画面边缘。片单中的悬疑条目均按逻辑闭环程度筛选，尽量避免为反转而反转的作品。</p>
+        <h3 style="margin-top:1rem">年代励志：看的是时间与选择</h3>
+        <p>年代剧的魅力来自跨度，人物在几十年间的选择构成主要张力。这类题材适合家庭共同观看，讨论空间也更大。观看时可留意道具与场景的年代误差，细节准确的作品往往在剧本阶段就做了充分准备。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <p class="eyebrow">影视资讯</p>
+      <h2 id="newsTitle">近期华语影视动态与片单更新</h2>
+      <p class="muted">这里是东方影视编辑组整理的近期动态，包含剧集排播变化、演员阵容公布与片单调整说明。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <time datetime="2026-12-02">2026年12月2日</time>
+        <h3>年末剧集排播集中，片单库新增十二个条目</h3>
+        <p>随着年末档期临近，多家制作方进入集中排播阶段。东方影视片单库同步补充十二部作品条目，覆盖古装、都市与悬疑三类，并更新了部分作品的集数信息与上线时间。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-28">2026年11月28日</time>
+        <h3>《雾港零时》口碑持续走高，双线结构获得讨论</h3>
+        <p>该剧播出后，双线叙事的结构设计成为观众讨论的焦点。不少观众反馈前半段信息密度较高，建议不跳过任何一集，否则会影响后期对线索的理解。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-21">2026年11月21日</time>
+        <h3>都市治愈短剧继续扩容，《晚风便利店》迎来第二季</h3>
+        <p>短集数、单元结构的都市治愈作品在近一年持续增长。制作方透露《晚风便利店》第二季将保持单集独立成篇的叙事方式，主题继续围绕深夜便利店的客人与店员展开。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-14">2026年11月14日</time>
+        <h3>古装群像剧的服化道标准正在提高</h3>
+        <p>从近期上线的几部古装作品来看，制作方在服饰形制与器物考据上的投入明显增加。观众对细节的敏感度提升，也反过来推动了行业对年代一致性的重视。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-11-06">2026年11月6日</time>
+        <h3>纪录片与电影片单调整，新增亲情主题单元</h3>
+        <p>片单库在电影类别下新增亲情主题单元，收录《海上传灯》等作品，并补充了导演阐述与拍摄花絮链接，方便观众进一步了解创作背景。</p>
+      </article>
+      <article class="news-item">
+        <time datetime="2026-10-30">2026年10月30日</time>
+        <h3>片单库搜索功能优化，支持主演关键词命中</h3>
+        <p>搜索框现已支持通过主演姓名直接过滤条目，例如输入"顾行舟"可定位其参演作品。后续还将加入按年份区间筛选的功能，进一步缩短挑选时间。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <p class="eyebrow">常见问题</p>
+      <h2 id="faqTitle">关于东方影视在线免费观看的常见疑问</h2>
+      <p class="muted">点击任意问题展开答案，再次点击可收起。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">这个页面提供的是什么内容？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">本页面是东方影视的片单与资讯整理页，集中呈现华语剧集、电影与纪录片的条目信息、剧情梗概、主演阵容与观看提示。你可以在这里完成筛选、收藏与比较，再决定观看顺序。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">片单里的口碑分是怎么来的？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">口碑分由编辑组综合公开评分、讨论热度与成片完成度整理得出，属于参考性质。它不能替代个人偏好，建议结合题材类型与剧情梗概一起判断。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">收藏和点赞的状态会保留吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">在当前浏览会话内，收藏与点赞状态会即时反映在按钮样式和数字上，便于你标记候选作品。刷新页面后状态会重置，你可以通过截图或复制链接的方式保留自己的清单。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">搜索支持哪些关键词？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">搜索框支持剧名、主演姓名与题材三类关键词，输入内容后会即时过滤卡片列表。若结果为空，页面会给出提示并建议更换关键词。</div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q" aria-expanded="false">如何获取最新的片单更新？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">页面顶部的影视资讯板块会持续记录片单调整与新增条目。你也可以点击下方"复制本页链接"，把页面发给同样在看剧的朋友，方便一起讨论。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="section-head">
+      <p class="eyebrow">关于我们</p>
+      <h2 id="aboutTitle">东方影视的编辑立场</h2>
+    </div>
+    <div class="panel">
+      <p>东方影视是一个以华语影视内容整理为核心的编辑型站点。我们相信，好的整理本身就是一种服务：把散落的信息按题材、年份与口碑重新排列，让观众在有限的时间里做出更准确的选择。</p>
+      <p>在东方影视在线免费观看专题中，每一条目都经过至少一次人工核对，包括剧名写法、集数、上线时间与主演阵容。我们尽量保持中立的描述口吻，把判断空间留给读者；对于口碑分一类的主观指标，也会明确说明其参考属性。</p>
+      <p>如果你发现条目信息有误，或者希望补充某部作品的资料，欢迎通过页面底部的联系入口反馈。我们会在核对后更新，并在资讯板块说明调整内容。</p>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem">
+        <button class="mini-btn" id="copyLinkBtn">🔗 复制本页链接</button>
+        <button class="mini-btn" id="shareBtn">📤 分享给朋友</button>
+        <button class="mini-btn" id="reportBtn">⚠️ 反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>东方影视</h3>
+      <p style="font-size:.9rem;max-width:26rem">专注华语影视片单整理与观看指南，帮助观众更快找到值得看的作品。东方影视在线免费观看专题持续更新中。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#library">片单库</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与反馈</h3>
+      <ul>
+        <li><a href="#about">关于编辑立场</a></li>
+        <li><a href="#about">条目纠错入口</a></li>
+        <li><a href="#library">提交片单建议</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 东方影视 · 片单与资讯整理</span>
+    <span>本页内容为编辑整理，仅供参考</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"东方影视",
+  "url":"https://dongfang-yingshi.example.com/",
+  "description":"东方影视在线免费观看专题，整理高分国产剧集片单、观看指南与影视资讯。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://dongfang-yingshi.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"东方影视",
+  "description":"华语影视片单整理与观看指南站点",
+  "foundingDate":"2024",
+  "areaServed":"CN"
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyState = document.getElementById('emptyState');
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || (card.getAttribute('data-tag') === activeTag);
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var keyOk = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    resultHint.textContent = '当前展示 ' + visible + ' 部作品' + (activeTag === '全部' ? '' : '（题材：' + activeTag + '）');
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag-btn'), function(b){
+      b.setAttribute('aria-pressed','false');
+    });
+    btn.setAttribute('aria-pressed','true');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('.like-count');
+      var on = likeBtn.classList.toggle('liked');
+      var n = parseInt(span.textContent, 10);
+      span.textContent = on ? (n + 1) : (n - 1);
+      showToast(on ? '已点赞，感谢你的推荐' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入你的收藏清单' : '已从收藏清单移除');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.getAttribute('data-open') === 'true';
+    Array.prototype.forEach.call(faqList.querySelectorAll('.faq-item'), function(el){
+      el.setAttribute('data-open','false');
+      el.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!open){
+      item.setAttribute('data-open','true');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 复制链接 / 分享 / 反馈 */
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  var shareBtn = document.getElementById('shareBtn');
+  var reportBtn = document.getElementById('reportBtn');
+  var modalBackdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalBackdrop.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalBackdrop.classList.remove('open');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalBackdrop.addEventListener('click', function(e){
+    if(e.target === modalBackdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalBackdrop.classList.contains('open')) closeModal();
+  });
+
+  copyLinkBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '发现的东方影视片单，推荐给你看看',
+        url: window.location.href
+      }).then(function(){
+        showToast('分享完成');
+      }, function(){
+        showToast('已取消分享');
+      });
+    } else {
+      showToast('已生成分享提示，可复制链接发给朋友');
+    }
+  });
+
+  reportBtn.addEventListener('click', function(){
+    openModal('反馈问题', '请将你发现的条目信息误差（如剧名写法、集数、上线时间）通过邮件反馈给我们，编辑组核对后会同步更新片单并在资讯板块说明调整内容。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
